@@ -155,7 +155,7 @@ extern "C" {
 
 
 	static const uint32_t MAX_LOG_SPAM = 60;
-	static const uint32_t LOW_LOG_SPAM = 2;
+	static const uint32_t LOW_LOG_SPAM = 1;
 	static const uint32_t RESET_LOG_SPAM = 120;
 
 	static const uint32_t SYSTEM_STABLE = 6;
